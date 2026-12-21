@@ -79,7 +79,7 @@ for note, slug, title in POSTS:
     page = (f"{heading}\n\n*{date} · {AUTHOR}*\n\n![{title}](images/{slug}.jpg)\n\n{rest}\n\n"
             f"---\n\n[ดูโพสต์นี้บน Facebook]({meta['post-link']})\n")
     (SITE / f"docs/blog/{slug}.md").write_text(page, encoding="utf-8", newline="\n")
-    index.append(f"- {date} · [{title}]({slug}.md)")
+    index.append(f"- [{title}]({slug}.md)")
     nav.append(f"      - '{title}': blog/{slug}.md")
 
 (SITE / "docs/blog/index.md").write_text(
