@@ -4,7 +4,7 @@ Each post's text, date and Facebook link come from its note in
 my-vault/03_Areas/tqf-posting/07-examples/. The page is that text minus the
 Facebook-only lines (follow and comment requests, the sign-off), with the date,
 author, picture and a link back to Facebook added. It also rewrites the blog
-index and the บทความ part of the nav in mkdocs.yml.
+index, whose hidden toctree lists the posts in the blog sidebar.
 
 To add a post: save its picture as docs/blog/images/<slug>.jpg, add a row to
 POSTS below, and run from the repo root:
@@ -201,14 +201,11 @@ for note, slug, title in POSTS:
             f"---\n\n[ดูโพสต์นี้บน Facebook]({meta['post-link']})\n")
     (SITE / f"docs/blog/{slug}.md").write_text(page, encoding="utf-8", newline="\n")
     index.append(f"- [{title}]({slug}.md)")
-    nav.append(f"      - '{title}': blog/{slug}.md")
+    nav.append(f"{title} <{slug}>")
 
+# The hidden toctree puts the posts in the blog's left sidebar, in this order.
 (SITE / "docs/blog/index.md").write_text(
-    "# บทความ\n\nบทความจากเพจ Facebook ของ TQF เรียงจากใหม่ไปเก่า\n\n" + "\n".join(index) + "\n",
+    "# บทความ\n\nบทความจากเพจ Facebook ของ TQF เรียงจากใหม่ไปเก่า\n\n" + "\n".join(index) + "\n\n"
+    "```{toctree}\n:hidden:\n\n" + "\n".join(nav) + "\n```\n",
     encoding="utf-8", newline="\n")
-
-config = SITE / "mkdocs.yml"
-text = config.read_text(encoding="utf-8")
-text = re.sub(r"  - บทความ:\n(      - .*\n)+", lambda m: "  - บทความ:\n" + "\n".join(nav) + "\n", text)
-config.write_text(text, encoding="utf-8", newline="\n")
 print(f"built {len(POSTS)} posts")

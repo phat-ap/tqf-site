@@ -1,0 +1,48 @@
+/* Sarabun covers both Thai and Latin, so headings and body match. */
+:root {
+  --pst-font-family-base: "Sarabun", "Helvetica Neue", Arial, sans-serif;
+  --pst-font-family-heading: "Sarabun", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* TQF slate (the Q in the logo) as the accent colour, lighter in dark mode. */
+html[data-theme="light"] {
+  --pst-color-primary: #4f5b73;
+  --pst-color-secondary: #657187;
+  --pst-color-link: #4f5b73;
+  --pst-color-link-hover: #2f3747;
+}
+html[data-theme="dark"] {
+  --pst-color-primary: #a9b6cf;
+  --pst-color-secondary: #96a5c0;
+  --pst-color-link: #a9b6cf;
+  --pst-color-link-hover: #d3dbea;
+}
+
+/* Thai needs a little more line height than Latin text. */
+.bd-article p,
+.bd-article li {
+  line-height: 1.8;
+}
+
+/* Post images fill the text column but never stretch past their size. */
+.bd-article img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* The full TQF wordmark on the home page. */
+.home-wordmark {
+  display: block;
+  max-width: 420px;
+  width: 100%;
+  margin: 0.5rem 0 1.5rem;
+}
+
+/* The home page title repeats the wordmark under it, so keep it for screen readers only. */
+section#tqf > h1 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
