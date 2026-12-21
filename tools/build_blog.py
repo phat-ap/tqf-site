@@ -52,7 +52,82 @@ DROP = re.compile(r"คอมเมนต์|มาแชร์กัน|ฝา�
 # Links Facebook shortened in the post text; the full ones come from the post's link targets.
 FIXES = {
     "สรุปจากหนังสือ The Money Formula ของ Wilmott และ Orrell ผู้เขียนบอกว่าภาพนี้ไม่พอจะอธิบายสิ่งที่ธนาคารทำจริง และ Bank of England ก็อธิบายไว้ในทางเดียวกันในบทความ Money creation in the modern economy ปี 2014 ครับ":
-        "สรุปจากหนังสือ The Money Formula ของ Wilmott และ Orrell ผู้เขียนบอกว่าภาพนี้ไม่พอจะอธิบายสิ่งที่ธนาคารทำจริง และ Bank of England ก็อธิบายไว้ในทางเดียวกันในบทความ [Money creation in the modern economy](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf) ปี 2014 ครับ","🔗 https://youtube.com/playlist...": "🔗 <https://youtube.com/playlist?list=PLUl4u3cNGP63ctJIEC1UnZ0btsphnnoHR>"}
+        "สรุปจากหนังสือ The Money Formula ของ Wilmott และ Orrell ผู้เขียนบอกว่าภาพนี้ไม่พอจะอธิบายสิ่งที่ธนาคารทำจริง และ Bank of England ก็อธิบายไว้ในทางเดียวกันในบทความ [Money creation in the modern economy](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf) ปี 2014 ครับ",
+    "🔗 https://youtube.com/playlist...": "🔗 <https://youtube.com/playlist?list=PLUl4u3cNGP63ctJIEC1UnZ0btsphnnoHR>",
+}
+
+# Section headings per post. Facebook has none, so each post's section lines are listed here:
+# the start of the line (after any leading emoji) and its level. The title is the only H1,
+# sections are H2, and numbered points inside a section are H3.
+HEADINGS = {
+    "2026-12-10-banks-do-not-lend-out-deposits": [
+        ("ปล่อยกู้คือการสร้างเงินใหม่", 2), ("สร้างได้ แต่ไม่ใช่ไม่จำกัด", 2), ("เมื่อความเสี่ยงขายต่อได้", 2)],
+    "2026-07-25-why-estimate-with-dv01": [
+        ("ต้นทุนในการคำนวณ", 2), ("การวิเคราะห์และการบริหารความเสี่ยง", 2), ("การทำ Sanity checks", 2)],
+    "2026-04-22-quant-foundations-finance": [
+        ("ทำไม Finance ถึงสำคัญสำหรับ Quant?", 2), ("หัวข้อหลักที่ควรรู้", 2),
+        ("1️⃣", 3), ("2️⃣", 3), ("3️⃣", 3), ("4️⃣", 3), ("มีข้อสังเกตอยู่อย่างหนึ่ง", 2)],
+    "2026-04-19-quants-and-private-company-discount-rates": [
+        ("เรื่องแรกที่คนมักสะดุดคือ size premium", 2), ("แล้วยิ่งถ้าบริษัทนั้นไม่มีแผนจะ IPO", 2)],
+    "2026-04-15-risk-adjusted-returns-beyond-sharpe": [
+        ("Sortino Ratio", 2), ("Calmar Ratio", 2), ("Treynor Ratio", 2), ("Information Ratio", 2)],
+    "2026-04-10-sharpe-ratio-is-not-the-last-word": [
+        ("ประเด็นที่หนึ่ง", 2), ("ประเด็นที่สอง", 2), ("ประเด็นที่สาม", 2)],
+    "2026-03-14-why-quants-distrust-correlation": [
+        ("1) Correlation", 2), ("2) Correlation", 2), ("3) Correlation", 2), ("สรุป", 2)],
+    "2025-11-01-the-many-types-of-arbitrage": [
+        ("Arbitrage แปลว่าอะไร?", 2), ("Pure Arbitrage", 2), ("Statistical Arbitrage", 2),
+        ("Merger Arbitrage", 2), ("Convertible Bond Arbitrage", 2)],
+    "2025-09-28-vega-the-bastard-greek": [
+        ("Vega คืออะไร", 2), ("ตัวอย่างที่น่าสนใจ", 2), ("สรุป", 2)],
+    "2025-09-21-do-you-need-stochastic-calculus": [
+        ("Stochastic Calculus คืออะไร", 2), ("ใช้ทำอะไรในโลกการเงิน", 2), ("แล้วสรุปเราต้องเรียนไหม?", 2)],
+    "2025-09-20-quant-foundations-programming": [
+        ("ทำไม Programming สำคัญสำหรับ Quant?", 2), ("ภาษาโปรแกรมที่ควรรู้", 2),
+        ("1️⃣", 3), ("2️⃣", 3), ("3️⃣", 3), ("4️⃣", 3)],
+    "2025-09-14-quant-foundations-mathematics": [
+        ("ระดับความรู้ที่ควรมี", 2), ("หัวข้อหลักที่ควรรู้", 2),
+        ("1️⃣", 3), ("2️⃣", 3), ("3️⃣", 3), ("4️⃣", 3)],
+    "2025-09-13-how-to-start-as-a-quant": [
+        ("1️⃣", 2), ("2️⃣", 2), ("3️⃣", 2), ("4️⃣", 2), ("5️⃣", 2)],
+    "2025-09-07-quant-careers-model-risk-validation": [
+        ("แล้วสายงานนี้ทำอะไรกันบ้าง", 2), ("1️⃣", 3), ("2️⃣", 3), ("3️⃣", 3), ("4️⃣", 3)],
+    "2025-09-06-quant-careers-investment-asset-management": [
+        ("1️⃣", 2), ("2️⃣", 2), ("3️⃣", 2), ("4️⃣", 2)],
+}
+
+# Emoji and other pictographs, stripped from headings so they look alike across posts.
+EMOJI = re.compile(r"[\U0001F000-\U0001FFFF←-⇿⌀-⏿☀-➿⬀-⯿️‍]")
+KEYCAP = re.compile(r"^([0-9])️?⃣\s*")
+
+
+def clean_heading(text):
+    """Drop emoji; turn a keycap number (1️⃣) or '1)' into '1.'."""
+    text = KEYCAP.sub(lambda m: m.group(1) + ". ", text.strip())
+    text = re.sub(r"\s{2,}", " ", EMOJI.sub("", text)).strip()
+    return re.sub(r"^([0-9])\) ", r"\1. ", text)
+
+
+def add_headings(slug, text):
+    """Turn the listed section lines into headings. A heading line glued to its first
+    paragraph (no blank line between) is split off."""
+    wanted = list(HEADINGS.get(slug, []))
+    out = []
+    for para in re.split(r"\n\s*\n", text):
+        first, _, after = para.partition("\n")
+        bare = EMOJI.sub("", first).strip()
+        for i, (start, level) in enumerate(wanted):
+            if first.strip().startswith(start) or bare.startswith(start):
+                out.append("#" * level + " " + clean_heading(first))
+                if after.strip():
+                    out.append(after.strip())
+                del wanted[i]
+                break
+        else:
+            out.append(para)
+    if wanted:
+        raise SystemExit(f"{slug}: headings not found: {[w for w, _ in wanted]}")
+    return "\n\n".join(out)
 
 
 def read_note(name):
@@ -75,6 +150,8 @@ for note, slug, title in POSTS:
     heading, rest = body.split("\n", 1)
     lines = [FIXES.get(l, l) for l in rest.splitlines() if not DROP.search(l.strip())]
     rest = re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+    rest = add_headings(slug, rest)
+    heading = "# " + clean_heading(heading.lstrip("# "))
     date = thai_date(meta["date"])
     page = (f"{heading}\n\n*{date} · {AUTHOR}*\n\n![{title}](images/{slug}.jpg)\n\n{rest}\n\n"
             f"---\n\n[ดูโพสต์นี้บน Facebook]({meta['post-link']})\n")

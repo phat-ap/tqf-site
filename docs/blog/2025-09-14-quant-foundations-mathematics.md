@@ -1,4 +1,4 @@
-# 📘 Quant Foundational Knowledge ตอน คณิตศาสตร์
+# Quant Foundational Knowledge ตอน คณิตศาสตร์
 
 *14 กันยายน 2025 · ภัทร อภิวัฒนกุล*
 
@@ -6,7 +6,7 @@
 
 การจะก้าวเข้าสู่วงการ Quant Finance ต้องมี 3 รากฐาน ได้แก่ การเงิน การเขียนโปรแกรม และคณิตศาสตร์ วันนี้ผมเลยรวบรวมแนวทางการเรียนรู้ พร้อมตัวอย่างเนื้อหาที่ควรรู้ ก่อนเริ่มเดินทางในสายควอนท์ครับ
 
-🎯 ระดับความรู้ที่ควรมี
+## ระดับความรู้ที่ควรมี
 
 คณิตศาสตร์ที่คนจะเริ่มสายควอนท์ควรจะต้องรู้ ได้แก่
 
@@ -21,9 +21,9 @@
 
 วันนี้เรามารวบรวมแหล่งการเรียนรู้หลาย ๆ แหล่งสำหรับการศึกษาปูพื้นฐานความเป็นควอนท์ครับ
 
-🧮 หัวข้อหลักที่ควรรู้
+## หัวข้อหลักที่ควรรู้
 
-1️⃣ Calculus (แคลคูลัส)
+### 1. Calculus (แคลคูลัส)
 
 สิ่งที่ควรรู้จัก:
 
@@ -36,7 +36,7 @@
 
 <https://youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr>
 
-2️⃣ Probability and Statistics (ความน่าจะเป็นและสถิติ)
+### 2. Probability and Statistics (ความน่าจะเป็นและสถิติ)
 
 สิ่งที่ควรรู้จัก:
 
@@ -53,7 +53,7 @@
 - Prob: <https://youtube.com/playlist?list=PLUl4u3cNGP60hI9ATjSFgLZpbNJ7myAg6>
 - Stat: <https://youtube.com/playlist?list=PLUl4u3cNGP60uVBMaoNERc6knT_MgPKS0>
 
-3️⃣ Differential Equations (สมการเชิงอนุพันธ์)
+### 3. Differential Equations (สมการเชิงอนุพันธ์)
 
 สิ่งที่ควรรู้จัก:
 
@@ -75,7 +75,7 @@ The Bright Side of Mathetics ก็เป็นช่องที่ดีมา
 
 (ส่วน PDE นี่ ผมไม่มองว่าไม่ใช่ Foundational สักเท่าไหร่)
 
-4️⃣ Linear Algebra (พีชคณิตเชิงเส้น)
+### 4. Linear Algebra (พีชคณิตเชิงเส้น)
 
 สิ่งที่ควรรู้จัก:
 

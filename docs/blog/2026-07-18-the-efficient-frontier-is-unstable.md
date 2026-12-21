@@ -1,4 +1,4 @@
-# 📊 The Efficient Frontier is Unstable
+# The Efficient Frontier is Unstable
 
 *18 กรกฎาคม 2026 · ภัทร อภิวัฒนกุล*
 

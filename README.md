@@ -12,7 +12,7 @@ The pages in `docs/blog/` are generated from the TQF example posts in the vault 
 
 1. Make sure its vault note has `date:` and `post-link:` filled.
 2. Save the post's picture as `docs/blog/images/<slug>.jpg`.
-3. Add a row to `POSTS` in `tools/build_blog.py`, newest first.
+3. Add a row to `POSTS` in `tools/build_blog.py`, newest first. If the post has sections, list them under its slug in `HEADINGS`: the start of each section line and its level (2 for a section, 3 for a numbered point inside one). The script stops if a listed line isn't found.
 4. Run `python tools/build_blog.py` from the repo root. It rewrites the post pages, the blog index, and the บทความ list in `mkdocs.yml`. It expects the vault beside this repo; pass its path otherwise.
 
-The script drops Facebook-only lines (follow and comment requests, the sign-off) and adds the date, author, picture and a link back to Facebook.
+The script drops Facebook-only lines (follow and comment requests, the sign-off), turns the listed section lines into headings with their emoji removed, and adds the date, author, picture and a link back to Facebook.

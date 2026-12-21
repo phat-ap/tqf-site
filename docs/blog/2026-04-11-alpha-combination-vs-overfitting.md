@@ -1,4 +1,4 @@
-# 📊 Alpha Combination vs Overfitting เมื่อ Sharpe สูงกว่าไม่ได้แปลว่าดีกว่า
+# Alpha Combination vs Overfitting เมื่อ Sharpe สูงกว่าไม่ได้แปลว่าดีกว่า
 
 *11 เมษายน 2026 · ภัทร อภิวัฒนกุล*
 

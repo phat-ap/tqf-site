@@ -1,4 +1,4 @@
-# 📘 อยากเริ่มเป็น Quant วันนี้เลย ต้องเริ่มจากไหน
+# อยากเริ่มเป็น Quant วันนี้เลย ต้องเริ่มจากไหน
 
 *13 กันยายน 2025 · ภัทร อภิวัฒนกุล*
 
@@ -6,7 +6,7 @@
 
 หลายคนสงสัยว่าอยากเข้ามาเรียนรู้สายนี้ ควรเริ่มตรงไหน วันนี้ผมมาแจกลิสต์คอร์สดี ๆ ที่ต่อให้ไม่ฟรีก็ไม่แพง เหมาะทั้งคนที่อยากลองลิ้มรส และคนที่จริงจังอยากไปสายนี้เต็มตัวครับ ผมเองก็กลับมาเรียนซ้ำหลายอันที่ผมใช้เองเช่นกัน
 
-1️⃣ Financial Engineering and Risk Management Specialization – Columbia University (Coursera)
+## 1. Financial Engineering and Risk Management Specialization – Columbia University (Coursera)
 
 🔗 <https://www.coursera.org/specializations/financialengineering>
 
@@ -22,7 +22,7 @@ Specialization บน Coursera เป็นการมัดรวมหลา�
 
 👉 แต่ถ้าอยากพัฒนาตัวเองเพื่อทำงานสายนี้จริง โดยเฉพาะในวงการธนาคาร แนะนำเรียนครบทุกคอร์สครับ
 
-2️⃣ Udemy – Hudson and Thames Quantitative Research
+## 2. Udemy – Hudson and Thames Quantitative Research
 
 🔍 เสิร์ชชื่อก็จะเจอหลายคอร์ส เช่น
 
@@ -31,20 +31,20 @@ Specialization บน Coursera เป็นการมัดรวมหลา�
 
 💡 Udemy ลดราคาบ่อยมาก ใจเย็น ๆ รอโปร เหลือแค่หลักร้อยบาทต่อคอร์สเท่านั้น
 
-3️⃣ MIT 18.S096 – Topics in Mathematics with Applications in Finance
+## 3. MIT 18.S096 – Topics in Mathematics with Applications in Finance
 
 🔗 <https://youtube.com/playlist?list=PLUl4u3cNGP63ctJIEC1UnZ0btsphnnoHR>
 
 ✅ คอร์สนี้ครบถ้วน ได้บรรยากาศเรียนจริง ๆ แต่ต้องยอมรับว่าเน้นวิชาการและลงรายละเอียดลึก อาจไม่เหมาะสำหรับการดูผ่าน ๆ แนะนำว่าลองเลือกหัวข้อที่สนใจมาศึกษา แล้วใช้ชุดนี้ประกอบครับ
 
-4️⃣ FreeCodeCamp – Python & Algo Trading
+## 4. FreeCodeCamp – Python & Algo Trading
 
 - 🔗 <https://youtu.be/9Y3yaoi9rUQ>
 - 🔗 <https://youtu.be/xfzGZB4HhEE>
 
 🎥 สอนฟรีเป็นชั่วโมง ๆ เหมาะสำหรับคนที่กำลังเรียนเขียนโปรแกรม และอยากได้ตัวอย่างโปรเจค
 
-5️⃣ Financial Markets – Yale University (Coursera)
+## 5. Financial Markets – Yale University (Coursera)
 
 🔗 <https://www.coursera.org/learn/financial-markets-global>
 
