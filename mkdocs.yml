@@ -4,6 +4,7 @@ site_url: https://www.tqf.or.th/
 
 theme:
   name: readthedocs
+  custom_dir: overrides
   locale: en
   navigation_depth: 3
 
