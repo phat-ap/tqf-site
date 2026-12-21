@@ -1,6 +1,6 @@
 site_name: TQF
 site_description: สมาคมนักวิเคราะห์เชิงปริมาณและวิศวกรการเงินไทย (Thailand Association of Quantitative Analysts and Financial Engineers)
-# site_url: https://www.tqf.or.th/   # set once the domain points here
+site_url: https://www.tqf.or.th/
 
 theme:
   name: readthedocs
