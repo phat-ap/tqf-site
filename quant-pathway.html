@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+
+
+<html lang="th" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>เส้นทางควอนท์ (Quant Pathway) &#8212; TQF</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=4a132169" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="_static/documentation_options.js?v=dae6d00e"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'quant-pathway';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://www.tqf.or.th/quant-pathway.html" />
+    <link rel="icon" href="_static/favicon.ico"/>
+    <link rel="author" title="About these documents" href="about.html" />
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="บทความ" href="blog/index.html" />
+    <link rel="prev" title="เกี่ยวกับ TQF" href="about.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="th"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/tqf-mark.png" class="logo__image only-light" alt="TQF"/>
+    <img src="_static/tqf-mark-dark.png" class="logo__image only-dark pst-js-only" alt="TQF"/>
+  
+  
+    <p class="title logo__title">TQF</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="about.html">
+    เกี่ยวกับ TQF
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    เส้นทางควอนท์
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="blog/index.html">
+    บทความ
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="contact.html">
+    ติดต่อ
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.facebook.com/profile.php?id=61578789130423" title="Facebook" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-facebook fa-lg" aria-hidden="true"></i><span class="visually-hidden">Facebook</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+    </div>
+  
+
+  
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="about.html">
+    เกี่ยวกับ TQF
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    เส้นทางควอนท์
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="blog/index.html">
+    บทความ
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="contact.html">
+    ติดต่อ
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.facebook.com/profile.php?id=61578789130423" title="Facebook" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-facebook fa-lg" aria-hidden="true"></i><span class="visually-hidden">Facebook</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">เส้นทางควอนท์ (Quant Pathway)</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="quant-pathway">
+<span id="เสนทางควอนท-quant-pathway"></span><h1>เส้นทางควอนท์ (Quant Pathway)<a class="headerlink" href="#quant-pathway" title="Link to this heading">#</a></h1>
+<p>ทีมงาน TQF ได้จัดทำเส้นทางทักษะสำหรับผู้ที่สนใจสายงานควอนท์ โดยรวบรวมองค์ความรู้ที่ควรศึกษา และแบ่งออกเป็น 3 ระดับหลัก ได้แก่ …</p>
+<p><strong>ความรู้พื้นฐาน (Foundational)</strong> พื้นฐานที่ทุกคนที่อยากเข้าวงการควอนท์ ต้องเรียนรู้ ไม่ว่าจะเลือกไปสายไหนก็ตาม เพราะเป็นรากฐานในการคิด วิเคราะห์ และพัฒนาทักษะต่อยอดในอนาคต</p>
+<p><strong>ความรู้แก่นหลัก (Core)</strong> องค์ความรู้ที่ควอนท์ทุกคน ควรศึกษา ไม่ใช่แค่เพื่อทำงานในสายของตัวเอง แต่เพื่อเข้าใจภาพรวมของอุตสาหกรรมการเงิน และสามารถสื่อสารกับผู้เชี่ยวชาญด้านอื่น ๆ ได้อย่างมีประสิทธิภาพ</p>
+<p><strong>ความรู้เฉพาะทาง (Specialized)</strong> ความรู้ที่ควอนท์สามารถ เลือกศึกษาเพิ่มเติม ตามความสนใจหรือความต้องการสร้างความเชี่ยวชาญเฉพาะด้าน ทั้งเพื่อยกระดับศักยภาพของอุตสาหกรรม และสร้างจุดแข็งเฉพาะตัวในสายอาชีพ</p>
+<section id="foundational">
+<span id="ความรพนฐาน-foundational"></span><h2>ความรู้พื้นฐาน (Foundational)<a class="headerlink" href="#foundational" title="Link to this heading">#</a></h2>
+<section id="finance">
+<span id="การเงน-finance"></span><h3>การเงิน (Finance)<a class="headerlink" href="#finance" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Time value of money (discounting, compounding, annuities)</p></li>
+<li><p>Financial instruments (equities, bonds, derivatives basics)</p></li>
+<li><p>Portfolio theory basics (CAPM, mean-variance, APT)</p></li>
+<li><p>Corporate finance basics (capital structure, leverage, WACC)</p></li>
+<li><p>Financial statements (balance sheet, P&amp;L, cash flow)</p></li>
+</ul>
+</section>
+<section id="mathematics">
+<span id="คณตศาสตร-mathematics"></span><h3>คณิตศาสตร์ (Mathematics)<a class="headerlink" href="#mathematics" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Calculus (differentiation, integration, multivariable calculus)</p></li>
+<li><p>Linear algebra (matrices, eigenvalues, SVD, optimization foundations)</p></li>
+<li><p>Probability and statistics (distributions, estimators, hypothesis testing, regression)</p></li>
+<li><p>Differential equations (ODEs, PDEs)</p></li>
+</ul>
+</section>
+<section id="programming">
+<span id="การเขยนโปรแกรม-programming"></span><h3>การเขียนโปรแกรม (Programming)<a class="headerlink" href="#programming" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Data Handling and Processing</p></li>
+<li><p>Statistical and Mathematical Libraries</p></li>
+<li><p>Object-Oriented Programming</p></li>
+<li><p>Numerical Methods</p></li>
+<li><p>Languages: Python, C++, R, VBA</p></li>
+</ul>
+</section>
+</section>
+<section id="core">
+<span id="ความรแกนหลก-core"></span><h2>ความรู้แก่นหลัก (Core)<a class="headerlink" href="#core" title="Link to this heading">#</a></h2>
+<section id="advanced-mathematical-methods">
+<h3>Advanced Mathematical Methods<a class="headerlink" href="#advanced-mathematical-methods" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Stochastic calculus: Stochastic processes, Markov processes, martingales, Ito's Lemma, change of numeraire</p></li>
+<li><p>Statistical methods: Bayesian inference, copulas, and extreme value theory</p></li>
+<li><p>Numerical methods: Finite difference methods, Monte Carlo simulations, and variance reduction</p></li>
+</ul>
+</section>
+<section id="asset-behavior-modeling">
+<span id="asset-behavior--modeling"></span><h3>Asset Behavior &amp; Modeling<a class="headerlink" href="#asset-behavior-modeling" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Asset pricing (no-arbitrage, risk-neutral valuation, CAPM extensions)</p></li>
+<li><p>Option pricing theory (Binomial models, Black-Scholes, Greeks, implied volatility)</p></li>
+<li><p>Volatility modeling (ARCH/GARCH, stochastic volatility, SABR, volatility skews/smiles, realized volatility)</p></li>
+<li><p>Market microstructure basics (order book dynamics, liquidity, transaction costs, market impact models)</p></li>
+</ul>
+</section>
+<section id="fixed-income-and-credit">
+<h3>Fixed Income and Credit<a class="headerlink" href="#fixed-income-and-credit" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Term structure modeling (Vasicek, CIR, Hull-White, HJM, LMM, Nelson-Siegel)</p></li>
+<li><p>Yield curve construction and analysis (bootstrapping, interpolation techniques)</p></li>
+<li><p>Duration and convexity (key rate duration, partial durations)</p></li>
+<li><p>Credit risk models (structural vs reduced-form, Merton model, KMV)</p></li>
+<li><p>IFRS 9 / Basel frameworks (PD, LGD, EAD, ECL, stress testing)</p></li>
+<li><p>Securitization and structured products (ABS, MBS, CDOs, CLOs)</p></li>
+</ul>
+</section>
+<section id="risk-management">
+<h3>Risk Management<a class="headerlink" href="#risk-management" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Value-at-Risk (parametric, historical, Monte Carlo, tail VaR)</p></li>
+<li><p>Expected Shortfall (coherent risk measures)</p></li>
+<li><p>Hedging strategies (delta, gamma, vega, cross-asset hedging)</p></li>
+<li><p>Liquidity risk, counterparty risk, model risk (model validation, backtesting)</p></li>
+<li><p>Stress testing &amp; scenario analysis (extreme events, reverse stress testing)</p></li>
+</ul>
+</section>
+<section id="machine-learning-data-science">
+<span id="machine-learning--data-science"></span><h3>Machine Learning &amp; Data Science<a class="headerlink" href="#machine-learning-data-science" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Regression, classification, clustering</p></li>
+<li><p>Dimensionality reduction (PCA, SVD)</p></li>
+<li><p>Time series forecasting</p></li>
+<li><p>Feature engineering for financial data</p></li>
+<li><p>NLP (sentiment analysis, regulatory texts)</p></li>
+<li><p>Reinforcement learning in trading strategies</p></li>
+</ul>
+</section>
+</section>
+<section id="specialized">
+<span id="ความรเฉพาะทาง-specialized"></span><h2>ความรู้เฉพาะทาง (Specialized)<a class="headerlink" href="#specialized" title="Link to this heading">#</a></h2>
+<section id="portfolio-management">
+<h3>Portfolio Management<a class="headerlink" href="#portfolio-management" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Factor models (Fama-French, risk premia, multi-factor models)</p></li>
+<li><p>Portfolio optimization (mean-variance, robust optimization, Black-Litterman model)</p></li>
+<li><p>Efficient frontier and Sharpe ratio (risk-adjusted performance metrics)</p></li>
+<li><p>Risk parity, smart beta, asset allocation (dynamic asset allocation, ESG investing)</p></li>
+<li><p>Performance attribution (Brinson model, multi-period attribution)</p></li>
+<li><p>Portfolio stress testing (scenario-based, factor-based, dynamic hedging strategies)</p></li>
+</ul>
+</section>
+<section id="trading-execution">
+<span id="trading--execution"></span><h3>Trading &amp; Execution<a class="headerlink" href="#trading-execution" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Algorithmic trading (execution algos, TCA, market impact models)</p></li>
+<li><p>Market-making models (inventory management, bid-ask spread optimization)</p></li>
+<li><p>High-frequency trading (latency, order book modeling, co-location)</p></li>
+<li><p>Slippage and market impact (VWAP, TWAP, implementation shortfall)</p></li>
+<li><p>Statistical arbitrage and pairs trading</p></li>
+</ul>
+</section>
+<section id="derivatives-and-advanced-products">
+<h3>Derivatives and Advanced Products<a class="headerlink" href="#derivatives-and-advanced-products" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>XVA (CVA, DVA, FVA, KVA, MVA, regulatory capital adjustments)</p></li>
+<li><p>Exotic options pricing (barrier, Asian, quanto, lookback, digital options)</p></li>
+<li><p>Real options &amp; commodities (energy markets, real asset valuation)</p></li>
+<li><p>Local and stochastic volatility models (Dupire, Heston, SABR extensions)</p></li>
+<li><p>Interest rate and currency derivatives (swaps, caps, floors, cross-currency swaps)</p></li>
+<li><p>Hybrid derivatives (e.g., equity-credit hybrids)</p></li>
+<li><p>Weather and catastrophe derivatives</p></li>
+</ul>
+</section>
+<section id="credit-risk-management">
+<h3>Credit Risk Management<a class="headerlink" href="#credit-risk-management" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Probability of Default (PD), Loss Given Default (LGD), Exposure at Default (EAD)</p></li>
+<li><p>Credit portfolio modeling and forecasting</p></li>
+<li><p>Credit scoring/rating and early warning system (Machine learning applications)</p></li>
+<li><p>Counterparty risk and credit valuation adjustment (CVA)</p></li>
+<li><p>Stress testing for credit portfolios under regulatory frameworks</p></li>
+</ul>
+</section>
+<section id="regulation-implementation">
+<span id="regulation--implementation"></span><h3>Regulation &amp; Implementation<a class="headerlink" href="#regulation-implementation" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Basel III calculations, scenario analysis, capital optimization</p></li>
+<li><p>IFRS-related, e.g. expected credit loss, hedge accounting, fair value</p></li>
+<li><p>Collateral management (CSA, ISDA, margining, collateral optimization)</p></li>
+<li><p>Treasury and ALM models (liquidity coverage ratio, net stable funding ratio)</p></li>
+<li><p>Regulatory capital optimization (RWA, leverage ratio, stress testing frameworks)</p></li>
+</ul>
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#foundational">ความรู้พื้นฐาน (Foundational)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#finance">การเงิน (Finance)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mathematics">คณิตศาสตร์ (Mathematics)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#programming">การเขียนโปรแกรม (Programming)</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#core">ความรู้แก่นหลัก (Core)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#advanced-mathematical-methods">Advanced Mathematical Methods</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#asset-behavior-modeling">Asset Behavior &amp; Modeling</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fixed-income-and-credit">Fixed Income and Credit</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#risk-management">Risk Management</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#machine-learning-data-science">Machine Learning &amp; Data Science</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#specialized">ความรู้เฉพาะทาง (Specialized)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#portfolio-management">Portfolio Management</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#trading-execution">Trading &amp; Execution</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#derivatives-and-advanced-products">Derivatives and Advanced Products</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#credit-risk-management">Credit Risk Management</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#regulation-implementation">Regulation &amp; Implementation</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright สมาคมนักวิเคราะห์เชิงปริมาณและวิศวกรการเงินไทย (TQF).
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+  </body>
+</html>
