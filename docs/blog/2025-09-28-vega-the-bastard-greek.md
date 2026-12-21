@@ -32,4 +32,4 @@ Quantitative Thinking จะช่วยให้เราเข้าใจส�
 
 ---
 
-[ดูโพสต์นี้บน Facebook](https://www.facebook.com/photo.php?fbid=122122998866959637)
+[ดูโพสต์นี้บน Facebook](https://www.facebook.com/photo/?fbid=122122998866959637&set=pb.61578789130423.-2207520000)

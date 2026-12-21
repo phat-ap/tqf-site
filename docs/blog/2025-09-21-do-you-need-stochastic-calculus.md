@@ -40,4 +40,4 @@ Stochastic Calculus คือการเอาแคลคูลัสมาป
 
 ---
 
-[ดูโพสต์นี้บน Facebook](https://www.facebook.com/photo.php?fbid=122121554066959637)
+[ดูโพสต์นี้บน Facebook](https://www.facebook.com/photo/?fbid=122121554066959637&set=pb.61578789130423.-2207520000)
