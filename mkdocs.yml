@@ -10,11 +10,25 @@ theme:
 extra_css:
   - css/extra.css
 
+extra_javascript:
+  - js/nav.js
+
 nav:
   - หน้าแรก: index.md
   - เกี่ยวกับ TQF: about.md
   - เส้นทางควอนท์: quant-pathway.md
   - ติดต่อ: contact.md
+  - บทความ:
+      - 'Volatility “ระเบิด” ในช่วงเวลาสั้น ๆ': blog/2026-01-03-volatility-explodes-short-horizons.md
+      - 'The Many Types of Arbitrage': blog/2025-11-01-the-many-types-of-arbitrage.md
+      - 'Vega “The Bastard Greek”': blog/2025-09-28-vega-the-bastard-greek.md
+      - 'ต้องไปเรียน Stochastic Calculus ไหม?': blog/2025-09-21-do-you-need-stochastic-calculus.md
+      - 'Quant Foundational Knowledge ตอน การเขียนโปรแกรม': blog/2025-09-20-quant-foundations-programming.md
+      - 'Quant Foundational Knowledge ตอน คณิตศาสตร์': blog/2025-09-14-quant-foundations-mathematics.md
+      - 'อยากเริ่มเป็น Quant วันนี้เลย ต้องเริ่มจากไหน': blog/2025-09-13-how-to-start-as-a-quant.md
+      - 'เรียนควอนท์แล้วทำงานอะไรได้บ้าง ตอน Model Risk & Validation': blog/2025-09-07-quant-careers-model-risk-validation.md
+      - 'เรียนควอนท์แล้วทำงานอะไรได้บ้าง ตอน Investment & Asset Management': blog/2025-09-06-quant-careers-investment-asset-management.md
+      - 'เรียนควอนท์แล้วทำงานอะไรได้บ้าง ตอน Credit': blog/2025-08-31-quant-careers-credit.md
 
 markdown_extensions:
   - toc:
