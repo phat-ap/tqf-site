@@ -19,6 +19,16 @@ nav:
   - เส้นทางควอนท์: quant-pathway.md
   - ติดต่อ: contact.md
   - บทความ:
+      - 'ธนาคารไม่ได้เอาเงินฝากไปปล่อยกู้ การปล่อยกู้ต่างหากที่สร้างเงินฝาก': blog/2026-12-10-banks-do-not-lend-out-deposits.md
+      - 'ทำไมถึงประมาณการเปลี่ยนแปลงด้วย DV01 แทนที่จะคำนวณราคาใหม่ไปเลย?': blog/2026-07-25-why-estimate-with-dv01.md
+      - 'The Efficient Frontier is Unstable': blog/2026-07-18-the-efficient-frontier-is-unstable.md
+      - 'Quant Foundational Knowledge ตอน การเงิน': blog/2026-04-22-quant-foundations-finance.md
+      - 'Quants และ Discount Rate ของบริษัทเอกชน': blog/2026-04-19-quants-and-private-company-discount-rates.md
+      - 'นอกจาก Sharpe แล้ว ยังมี Risk-adjusted return อื่น ๆ อะไรบ้าง?': blog/2026-04-15-risk-adjusted-returns-beyond-sharpe.md
+      - 'Alpha Combination vs Overfitting': blog/2026-04-11-alpha-combination-vs-overfitting.md
+      - 'Sharpe Ratio ไม่ใช่คำตอบสุดท้ายของ Risk‑Adjusted Return': blog/2026-04-10-sharpe-ratio-is-not-the-last-word.md
+      - 'Risk กับ Uncertainty ไม่ใช่สิ่งเดียวกัน': blog/2026-04-06-risk-vs-uncertainty.md
+      - 'ทำไม Quant ถึงไม่ค่อยเชื่อใจ “Correlation” มากนัก?': blog/2026-03-14-why-quants-distrust-correlation.md
       - 'Volatility “ระเบิด” ในช่วงเวลาสั้น ๆ': blog/2026-01-03-volatility-explodes-short-horizons.md
       - 'The Many Types of Arbitrage': blog/2025-11-01-the-many-types-of-arbitrage.md
       - 'Vega “The Bastard Greek”': blog/2025-09-28-vega-the-bastard-greek.md
