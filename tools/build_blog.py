@@ -61,6 +61,14 @@ THAI_MONTHS = ["มกราคม", "กุมภาพันธ์", "มี�
 # Facebook-only lines: follow and comment requests, and the sign-off (the author goes under the title).
 DROP = re.compile(r"คอมเมนต์|มาแชร์กัน|ฝากกดติดตาม|ฝากติดตาม|^✍️|^ภัทร อภิวัฒนกุล|^TQF$|^[^\w]*(โม|ภัทร|Phat) TQF$")
 # Links Facebook shortened in the post text; the full ones come from the post's link targets.
+# Typos corrected on the website only; the vault keeps each post as published.
+TYPOS = {
+    "2026-12-17-mle-picks-what-makes-the-data-most-likely": [
+        ("อย่างเป็นระบบ Systematically low)", "อย่างเป็นระบบ (Systematically low)")],
+    "2026-12-20-what-open-interest-counts": [("ปืดสัญญา", "ปิดสัญญา")],
+    "2026-12-18-failed-capm-test-may-mean-the-index-is-not-the-market": [("หลายคนมันคิดว่า", "หลายคนมักคิดว่า")],
+}
+
 FIXES = {
     "สรุปจากหนังสือ The Money Formula ของ Wilmott และ Orrell ผู้เขียนบอกว่าภาพนี้ไม่พอจะอธิบายสิ่งที่ธนาคารทำจริง และ Bank of England ก็อธิบายไว้ในทางเดียวกันในบทความ Money creation in the modern economy ปี 2014 ครับ":
         "สรุปจากหนังสือ The Money Formula ของ Wilmott และ Orrell ผู้เขียนบอกว่าภาพนี้ไม่พอจะอธิบายสิ่งที่ธนาคารทำจริง และ Bank of England ก็อธิบายไว้ในทางเดียวกันในบทความ [Money creation in the modern economy](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf) ปี 2014 ครับ",
@@ -182,6 +190,10 @@ for note, slug, title in POSTS:
     heading, rest = body.split("\n", 1)
     lines = [FIXES.get(l, l) for l in rest.splitlines() if not DROP.search(l.strip())]
     rest = re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+    for old, new in TYPOS.get(slug, []):
+        if old not in rest:
+            raise SystemExit(f"{slug}: typo not found: {old}")
+        rest = rest.replace(old, new)
     rest = add_headings(slug, rest)
     heading = "# " + clean_heading(heading.lstrip("# "))
     date = thai_date(meta["date"])
