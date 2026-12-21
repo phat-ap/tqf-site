@@ -1,0 +1,23 @@
+site_name: TQF
+site_description: สมาคมนักวิเคราะห์เชิงปริมาณและวิศวกรการเงินไทย (Thailand Association of Quantitative Analysts and Financial Engineers)
+# site_url: https://www.tqf.or.th/   # set once the domain points here
+
+theme:
+  name: readthedocs
+  locale: en
+  navigation_depth: 3
+
+extra_css:
+  - css/extra.css
+
+nav:
+  - หน้าแรก: index.md
+  - เกี่ยวกับ TQF: about.md
+  - เส้นทางควอนท์: quant-pathway.md
+  - ติดต่อ: contact.md
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - tables

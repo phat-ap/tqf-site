@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap");
+
+/* Sarabun covers both Thai and Latin, so headings and body match. */
+body,
+.rst-content,
+.wy-nav-side,
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Sarabun", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Thai needs a little more line height than Latin text. */
+.rst-content p,
+.rst-content li {
+  line-height: 1.8;
+}
