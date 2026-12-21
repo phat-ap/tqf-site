@@ -20,6 +20,17 @@ nav:
   - เส้นทางควอนท์: quant-pathway.md
   - ติดต่อ: contact.md
   - บทความ:
+      - 'ตัวเลข Open interest นับอะไร': blog/2026-12-20-what-open-interest-counts.md
+      - 'โมเดล CDO ที่บีบค่าสหสัมพันธ์ 499,500 ค่าให้เหลือตัวเลขเดียว': blog/2026-12-19-cdo-model-squeezed-499500-correlations.md
+      - 'ทดสอบ CAPM แล้วไม่ผ่าน อาจบอกว่าดัชนีของเราไม่ใช่ “ตลาด”': blog/2026-12-18-failed-capm-test-may-mean-the-index-is-not-the-market.md
+      - 'MLE เลือกค่าที่ทำให้สิ่งที่เราเห็น “น่าจะเกิดที่สุด”': blog/2026-12-17-mle-picks-what-makes-the-data-most-likely.md
+      - 'ถ้าวันนี้ได้มาเป็นเงินสด คุณจะซื้อสิ่งที่ถืออยู่ไหม?': blog/2026-12-16-would-you-buy-it-with-cash-today.md
+      - 'ถ้าพารามิเตอร์ของโมเดลเปลี่ยนทุกสัปดาห์ แปลว่าโมเดลผิดหรือเปล่า?': blog/2026-12-15-calibrated-parameters-that-change-every-week.md
+      - 'โตเร็ว ไม่ได้แปลว่ามีค่ามากขึ้นเสมอไป': blog/2026-12-14-growing-fast-is-not-becoming-worth-more.md
+      - 'ถ้าราคาสะท้อนข้อมูลทุกอย่างแล้ว ใครจะยอมจ่ายเพื่อหาข้อมูล?': blog/2026-12-13-grossman-stiglitz-paradox.md
+      - 'บาปเจ็ดข้อของการลงทุนเชิงปริมาณ': blog/2026-12-12-seven-sins-of-quantitative-investing.md
+      - 'ผลิตภัณฑ์ -2 เท่า ไม่ได้ให้ -2 เท่าของทั้งสัปดาห์': blog/2026-12-11-minus-two-x-is-not-minus-two-x-of-the-week.md
+      - 'ค่าสถิติ Dickey-Fuller หน้าตาเหมือนค่า t แต่ไม่ใช่ค่า t': blog/2026-12-11-dickey-fuller-is-not-a-t-statistic.md
       - 'ธนาคารไม่ได้เอาเงินฝากไปปล่อยกู้ การปล่อยกู้ต่างหากที่สร้างเงินฝาก': blog/2026-12-10-banks-do-not-lend-out-deposits.md
       - 'ทำไมถึงประมาณการเปลี่ยนแปลงด้วย DV01 แทนที่จะคำนวณราคาใหม่ไปเลย?': blog/2026-07-25-why-estimate-with-dv01.md
       - 'The Efficient Frontier is Unstable': blog/2026-07-18-the-efficient-frontier-is-unstable.md

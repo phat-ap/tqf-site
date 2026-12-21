@@ -22,6 +22,17 @@ AUTHOR = "ภัทร อภิวัฒนกุล"
 
 # Newest first: (vault note, page slug, sidebar title). The slug also names the picture.
 POSTS = [
+    ("2026-12-20-what-open-interest-counts", "2026-12-20-what-open-interest-counts", "ตัวเลข Open interest นับอะไร"),
+    ("2026-12-19-cdo-model-squeezed-499500-correlations", "2026-12-19-cdo-model-squeezed-499500-correlations", "โมเดล CDO ที่บีบค่าสหสัมพันธ์ 499,500 ค่าให้เหลือตัวเลขเดียว"),
+    ("2026-12-18-failed-capm-test-may-mean-the-index-is-not-the-market", "2026-12-18-failed-capm-test-may-mean-the-index-is-not-the-market", "ทดสอบ CAPM แล้วไม่ผ่าน อาจบอกว่าดัชนีของเราไม่ใช่ “ตลาด”"),
+    ("2026-12-17-mle-picks-what-makes-the-data-most-likely", "2026-12-17-mle-picks-what-makes-the-data-most-likely", "MLE เลือกค่าที่ทำให้สิ่งที่เราเห็น “น่าจะเกิดที่สุด”"),
+    ("2026-12-16-would-you-buy-it-with-cash-today", "2026-12-16-would-you-buy-it-with-cash-today", "ถ้าวันนี้ได้มาเป็นเงินสด คุณจะซื้อสิ่งที่ถืออยู่ไหม?"),
+    ("2026-12-15-calibrated-parameters-that-change-every-week", "2026-12-15-calibrated-parameters-that-change-every-week", "ถ้าพารามิเตอร์ของโมเดลเปลี่ยนทุกสัปดาห์ แปลว่าโมเดลผิดหรือเปล่า?"),
+    ("2026-12-14-growing-fast-is-not-becoming-worth-more", "2026-12-14-growing-fast-is-not-becoming-worth-more", "โตเร็ว ไม่ได้แปลว่ามีค่ามากขึ้นเสมอไป"),
+    ("2026-12-13-grossman-stiglitz-paradox", "2026-12-13-grossman-stiglitz-paradox", "ถ้าราคาสะท้อนข้อมูลทุกอย่างแล้ว ใครจะยอมจ่ายเพื่อหาข้อมูล?"),
+    ("2026-12-12-seven-sins-of-quantitative-investing", "2026-12-12-seven-sins-of-quantitative-investing", "บาปเจ็ดข้อของการลงทุนเชิงปริมาณ"),
+    ("2026-12-11-minus-two-x-is-not-minus-two-x-of-the-week", "2026-12-11-minus-two-x-is-not-minus-two-x-of-the-week", "ผลิตภัณฑ์ -2 เท่า ไม่ได้ให้ -2 เท่าของทั้งสัปดาห์"),
+    ("2026-12-11-dickey-fuller-is-not-a-t-statistic", "2026-12-11-dickey-fuller-is-not-a-t-statistic", "ค่าสถิติ Dickey-Fuller หน้าตาเหมือนค่า t แต่ไม่ใช่ค่า t"),
     ("2026-12-10-banks-do-not-lend-out-deposits", "2026-12-10-banks-do-not-lend-out-deposits", "ธนาคารไม่ได้เอาเงินฝากไปปล่อยกู้ การปล่อยกู้ต่างหากที่สร้างเงินฝาก"),
     ("2026-07-25-why-estimate-with-dv01", "2026-07-25-why-estimate-with-dv01", "ทำไมถึงประมาณการเปลี่ยนแปลงด้วย DV01 แทนที่จะคำนวณราคาใหม่ไปเลย?"),
     ("2026-07-18-the-efficient-frontier-is-unstable", "2026-07-18-the-efficient-frontier-is-unstable", "The Efficient Frontier is Unstable"),
@@ -60,6 +71,27 @@ FIXES = {
 # the start of the line (after any leading emoji) and its level. The title is the only H1,
 # sections are H2, and numbered points inside a section are H3.
 HEADINGS = {
+    "2026-12-20-what-open-interest-counts": [("ข้อเท็จจริงที่มักถูกมองข้าม", 2)],
+    "2026-12-19-cdo-model-squeezed-499500-correlations": [
+        ("ครึ่งล้านพารามิเตอร์", 2), ("โมเดลที่กลายเป็นภาษากลาง", 2)],
+    "2026-12-18-failed-capm-test-may-mean-the-index-is-not-the-market": [
+        ("CAPM ทดสอบได้จริง ๆ แค่ข้อเดียว", 2)],
+    "2026-12-17-mle-picks-what-makes-the-data-most-likely": [
+        ("ถามกลับด้าน", 2), ("จากหมวกสู่ความผันผวน", 2), ("น่าจะเกิดที่สุด ไม่ได้แปลว่าดีที่สุด", 2)],
+    "2026-12-16-would-you-buy-it-with-cash-today": [
+        ("อคติยึดสถานะเดิม", 2), ("คำถามนี้ช่วยอะไร", 2)],
+    "2026-12-15-calibrated-parameters-that-change-every-week": [
+        ("การทดสอบง่าย ๆ ของเขา", 2), ("ทำไมพารามิเตอร์ถึงแกว่ง", 2), ("อีกฝั่งก็มีเหตุผล", 2)],
+    "2026-12-14-growing-fast-is-not-becoming-worth-more": [
+        ("สองบริษัทที่ต่างกันเฉพาะการลงทุนต่อ", 2), ("แล้ว P/E บอกอะไร", 2)],
+    "2026-12-13-grossman-stiglitz-paradox": [
+        ("Grossman-Stiglitz Paradox", 2), ("มันไม่ได้ล้ม EMH", 2)],
+    "2026-12-12-seven-sins-of-quantitative-investing": [
+        ("บาปเจ็ดข้อมีอะไรบ้าง", 2), ("สองข้อที่มักถูกมองข้าม", 2)],
+    "2026-12-11-minus-two-x-is-not-minus-two-x-of-the-week": [
+        ("คูณทีละวัน แล้วทบต้น", 2), ("ลองคิดด้วยตัวอย่างห้าวัน", 2), ("ไม่ได้แย่เสมอไป", 2)],
+    "2026-12-11-dickey-fuller-is-not-a-t-statistic": [
+        ("คำนวณเหมือน t แต่แจกแจงไม่เหมือน t", 2), ("ตัวเลขห่างกันแค่ไหน", 2)],
     "2026-12-10-banks-do-not-lend-out-deposits": [
         ("ปล่อยกู้คือการสร้างเงินใหม่", 2), ("สร้างได้ แต่ไม่ใช่ไม่จำกัด", 2), ("เมื่อความเสี่ยงขายต่อได้", 2)],
     "2026-07-25-why-estimate-with-dv01": [
